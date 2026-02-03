@@ -1,0 +1,28 @@
+{
+  "name": "plagiarism-checker",
+  "version": "1.0.0",
+  "description": "Full-stack plagiarism detection application",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "setup:db": "cd backend && npm run setup-db",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "build:all": "npm run build:backend && npm run build:frontend",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run preview"
+  },
+  "keywords": [
+    "plagiarism",
+    "detection",
+    "react",
+    "typescript",
+    "express",
+    "mysql"
+  ],
+  "author": "",
+  "license": "ISC"
+}
