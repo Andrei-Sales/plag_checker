@@ -177,11 +177,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the my License.
 
 ## 👨‍💻 Author
 
-Your Name - [GitHub Profile](https://github.com/YOUR-USERNAME)
+Your Name - [GitHub Profile](https://github.com/Andrei-Sales)
 
 ## 🙏 Acknowledgments
 
